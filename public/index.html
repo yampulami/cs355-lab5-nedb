@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeDB Insert/Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>NeDB JSON Insert / Search</h1>
+
+      <section class="grid">
+        <!-- INSERT BOX -->
+        <section class="panel">
+          <h2>Insert</h2>
+          <label for="insertInput">JSON document:</label>
+          <textarea id="insertInput" spellcheck="false">
+{"make":"tesla","model":"3","type":"sedan","msrp":44000}
+          </textarea>
+          <p class="hint">Insert expects a single JSON object.</p>
+          <button id="insertBtn">Insert</button>
+        </section>
+
+        <!-- SEARCH BOX -->
+        <section class="panel">
+          <h2>Search</h2>
+          <label for="searchInput">JSON query:</label>
+          <textarea id="searchInput" spellcheck="false">
+{"make":"tesla"}
+          </textarea>
+          <p class="hint">Use <code>{}</code> to return all documents.</p>
+          <button id="searchBtn">Search</button>
+        </section>
+      </section>
+
+      <!-- RESULTS -->
+      <section class="panel">
+        <h2>Results</h2>
+        <pre id="results">(results will show here)</pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
